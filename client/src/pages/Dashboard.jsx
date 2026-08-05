@@ -9,7 +9,7 @@ function Dashboard() {
     try {
       const token = localStorage.getItem("token");
 
-      const res = await fetch("http://localhost:5000/api/dashboard", {
+      const res = await fetch("https://sonnet-orphanage-1.onrender.com/api/dashboard", {
         headers: {
           Authorization: `Bearer ${token}`,
         },

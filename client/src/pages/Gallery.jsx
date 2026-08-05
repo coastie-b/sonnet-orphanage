@@ -12,7 +12,7 @@ function Gallery() {
 
   const fetchImages = async () => {
     try {
-      const res = await fetch("http://localhost:5000/api/gallery");
+      const res = await fetch("https://sonnet-orphanage-1.onrender.com/api/gallery");
       const data = await res.json();
 
       if (data.success) {
@@ -39,7 +39,7 @@ function Gallery() {
       formData.append("category", category);
       formData.append("image", image);
 
-      const res = await fetch("http://localhost:5000/api/gallery", {
+      const res = await fetch("https://sonnet-orphanage-1.onrender.com/api/gallery", {
         method: "POST",
         headers: {
           Authorization: `Bearer ${token}`,
@@ -73,7 +73,7 @@ function Gallery() {
       const token = localStorage.getItem("token");
 
       const res = await fetch(
-        `http://localhost:5000/api/gallery/${id}`,
+        `https://sonnet-orphanage-1.onrender.com/api/gallery/${id}`,
         {
           method: "DELETE",
           headers: {

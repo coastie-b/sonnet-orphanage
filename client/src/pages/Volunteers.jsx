@@ -16,7 +16,7 @@ function Volunteers() {
     try {
       const token = localStorage.getItem("token");
 
-      const res = await fetch("http://localhost:5000/api/volunteers", {
+      const res = await fetch("https://sonnet-orphanage-1.onrender.com/api/volunteers", {
         headers: {
           Authorization: `Bearer ${token}`,
         },
@@ -59,7 +59,7 @@ function Volunteers() {
       const token = localStorage.getItem("token");
 
       const res = await fetch(
-        `http://localhost:5000/api/volunteers/${id}`,
+        `https://sonnet-orphanage-1.onrender.com/api/volunteers/${id}`,
         {
           method: "DELETE",
           headers: {

@@ -14,7 +14,7 @@ function Admin() {
         return;
       }
 
-      const res = await fetch("http://localhost:5000/api/contact", {
+      const res = await fetch("https://sonnet-orphanage-1.onrender.com/api/contact", {
         headers: {
           Authorization: `Bearer ${token}`,
         },
@@ -71,7 +71,7 @@ function Admin() {
       const token = localStorage.getItem("token");
 
       const res = await fetch(
-        `http://localhost:5000/api/contact/${id}`,
+        `https://sonnet-orphanage-1.onrender.com/api/contact/${id}`,
         {
           method: "DELETE",
           headers: {

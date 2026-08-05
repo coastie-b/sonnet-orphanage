@@ -61,7 +61,7 @@ function Gallery() {
 
   const fetchGallery = async () => {
     try {
-      const res = await fetch("http://localhost:5000/api/gallery");
+      const res = await fetch("https://sonnet-orphanage-1.onrender.com/api/gallery");
       const data = await res.json();
 
       if (data.success && data.data.length > 0) {

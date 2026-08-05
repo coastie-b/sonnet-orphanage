@@ -22,7 +22,7 @@ function Volunteer() {
     e.preventDefault();
 
     try {
-      const res = await fetch("http://localhost:5000/api/volunteers", {
+      const res = await fetch("https://sonnet-orphanage-1.onrender.com/api/volunteers", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",

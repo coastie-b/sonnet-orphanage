@@ -15,7 +15,7 @@ function Settings() {
     try {
       const token = localStorage.getItem("token");
 
-      const res = await fetch("http://localhost:5000/api/settings", {
+      const res = await fetch("https://sonnet-orphanage-1.onrender.com/api/settings", {
         method: "PUT",
         headers: {
           "Content-Type": "application/json",
